@@ -1,9 +1,7 @@
 ## Data Carpentry Workshop
 ### 2015 Great Plains Network Meeting at Kansas State
 **May 29-30th, 2015**
-<!-
-<br>**Location:** Morgan Library, Event Hall, Colorado State University
--->
+
 <br>**Time:** 9:00am - 5:00pm
 
 1. [General Information](#general) <br>
