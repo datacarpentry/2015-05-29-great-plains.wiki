@@ -1,5 +1,7 @@
 ## Data Carpentry Workshop
 ### 2015 Great Plains Network Meeting at Kansas State
+**Location: Pavilion 1 - on the "P" level of the hotel**  
+The meeting registration desk is in the pre-function area in the lower level of the hotel
 **May 29-30th, 2015**
 
 <br>**Time:** 9:00am - 5:00pm
@@ -76,6 +78,5 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
     - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
 - SQL
-
 
 
