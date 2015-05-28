@@ -4,7 +4,7 @@
 The meeting registration desk is in the pre-function area in the lower level of the hotel
 **May 29-30th, 2015**
 
-<br>**Time:** 9:00am - 5:00pm
+<br>**Time:** 8:30am - 4:30pm
 
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
