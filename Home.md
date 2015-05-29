@@ -6,6 +6,12 @@ The meeting registration desk is in the pre-function area in the lower level of 
 
 <br>**Time:** 8:30am - 4:30pm
 
+### Wireless network
+### GPN2015
+### password: gpnm2015
+
+Etherpad: [https://datacarpentry.etherpad.mozilla.org/63](https://datacarpentry.etherpad.mozilla.org/63)
+
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
