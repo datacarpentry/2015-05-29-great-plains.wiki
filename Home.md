@@ -10,6 +10,7 @@ The meeting registration desk is in the pre-function area in the lower level of 
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
    1.3 [Logistics](#logistics) <br>
+   1.4 [Schedule](#schedule) <br>
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
     2.2 [Workshop Survey](#surveys) <br>
@@ -46,6 +47,36 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 Any other logistics information - lunch, internet, etc will be included here. 
 
+### <a name="schedule">Schedule
+
+### Day 1
+<table>
+<tr><td>8:30</td><td>Welcome and Introduction</td></tr>
+<tr><td>9:00</td><td><a href=http://datacarpentry.github.io/2015-05-29-great-plains/spreadsheet-ecology/>Data organization in spreadsheets</a></td></tr>
+<tr><td>10:15</td><td>Coffee</td></tr>
+<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
+<tr><td>12:00</td><td>Lunch</td></tr>
+<tr><td>1:00</td><td>Getting started with SQL</a></td></tr>
+<tr><td>2:30</td><td>Coffee</td></tr>
+<tr><td>2:45</td><td>Manipulating data in SQL</td></tr>
+<tr><td>4:00</td><td>Wrap up</td></tr>
+</table>
+
+### Day 2
+<table>
+<tr><td>8:30</td><td>Introducing Day 2</td></tr>
+<tr><td>8:45</td><td>Introduction to R and RStudio
+</td></tr>
+<tr><td>10:15</td><td>Coffee</td></tr>
+<tr><td>10:45</td><td>Manipulating data in R</td></tr>
+<tr><td>12:00</td><td>Lunch</td></tr>
+<tr><td>1:00</td><td>Data analysis in R</td></tr>
+<tr><td>2:30</td><td>Coffee</td></tr>
+<tr><td>2:45</td><td>Data visualization in R</td></tr>
+<tr><td>3:30</td><td>Wrap up</td></tr>
+</table>
+
+
 ### <a name="before">Before the Workshop
 
 ### <a name="setup"></a>Setup and Software Installation
@@ -78,5 +109,4 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
     - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
 - SQL
-
 
