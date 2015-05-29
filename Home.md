@@ -67,7 +67,7 @@ Any other logistics information - lunch, internet, etc will be included here.
 ### Day 2
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td>Introduction to R and RStudio
+<tr><td>8:45</td><td><a href=http://datacarpentry.github.io/R-ecology/>Introduction to R and RStudio</a>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td>Manipulating data in R</td></tr>
