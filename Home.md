@@ -78,7 +78,7 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>3:30</td><td>Wrap up</td></tr>
 </table>
 
-## Additional Materials
+#### Additional Materials
 
 ### <a name="before">Before the Workshop
 
