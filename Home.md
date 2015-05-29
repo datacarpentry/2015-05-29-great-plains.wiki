@@ -56,11 +56,11 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>8:30</td><td>Welcome and Introduction</td></tr>
 <tr><td>9:00</td><td><a href=http://datacarpentry.github.io/2015-05-29-great-plains/spreadsheet-ecology/>Data organization in spreadsheets</a></td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
+<tr><td>10:45</td><td><a href=http://datacarpentry.github.io/2015-05-29-great-plains/OpenRefine-ecology/00-starting-with-OpenRefine.html>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>Getting started with SQL</a></td></tr>
+<tr><td>1:00</td><td><a href=https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md>Getting started with SQL</a></td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Manipulating data in SQL</td></tr>
+<tr><td>2:45</td><td><a href=https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md>Manipulating data in SQL</a></td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
 </table>
 
