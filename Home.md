@@ -20,7 +20,7 @@ The meeting registration desk is in the pre-function area in the lower level of 
 
 Data Carpentry's aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain.
 
-Our curriculum includes:
+Our curriculum includes: [more detailed schedule](#schedule)
 * Day 1 morning: Data organization in spreadsheets and data cleaning with OpenRefine
 * Day 1 afternoon: Data management in SQL
 * Day 2 morning: Introduction to R
@@ -47,7 +47,9 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 Any other logistics information - lunch, internet, etc will be included here. 
 
-### <a name="schedule">Schedule
+<a name="schedule"></a>
+<a name="materials"></a>
+###Schedule and Workshop Materials
 
 ### Day 1
 <table>
@@ -76,6 +78,7 @@ Any other logistics information - lunch, internet, etc will be included here.
 <tr><td>3:30</td><td>Wrap up</td></tr>
 </table>
 
+## Additional Materials
 
 ### <a name="before">Before the Workshop
 
@@ -96,7 +99,7 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
-## <a name="materials"></a>Workshop Materials 
+## Workshop Materials 
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
@@ -109,4 +112,3 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
     - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
 - SQL
-
