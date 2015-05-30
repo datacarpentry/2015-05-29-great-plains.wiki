@@ -73,14 +73,23 @@ Any other logistics information - lunch, internet, etc will be included here.
 ### Day 2
 <table>
 <tr><td>8:30</td><td>Introducing Day 2</td></tr>
-<tr><td>8:45</td><td><a href=http://datacarpentry.github.io/R-ecology/>Introduction to R and RStudio</a>
+<tr><td>8:45</td><td>
+<ul>
+<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/01-intro-to-R.Rmd>Introduction to R and RStudio</a>
+<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/02-starting-with-data.Rmd>Starting with data</a>
+<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/03-data-frames.Rmd>Data frames</a>
+</ul>
 </td></tr>
 <tr><td>10:15</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>Manipulating data in R</td></tr>
+<tr><td>10:45</td><td>
+<ul>
+<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/04-manipulating-data.Rmd>Manipulating data</a>
+<li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/07-dplyr.Rmd>Data manipulation in dplyr</a>
+</ul>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>Data analysis in R</td></tr>
+<tr><td>1:00</td><td><li><a href=https://github.com/karawoo/R-ecology/blob/20150514-wsu/08-ggplot2.Rmd>Plotting with ggplot</a></td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Data visualization in R</td></tr>
+<tr><td>2:45</td><td>Data visualization in R and capstone</td></tr>
 <tr><td>3:30</td><td>Wrap up</td></tr>
 </table>
 
@@ -104,17 +113,3 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 [Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_9S9iTIWw6P3s0ol)
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
-
-## Workshop Materials 
-
-Workshop materials will continue to be updated, and lessons used in the class will be available here.
-
-- Data organization in spreadsheets
-    - [Data organization in spreadsheets lessons](http://datacarpentry.github.io/2015-05-03-NDIC/excel-ecology)
-- OpenRefine for data cleaning
-    - [OpenRefine lessons](https://github.com/datacarpentry/OpenRefine-ecology/blob/gh-pages/00-starting-with-OpenRefine.md)
-- R lessons
-    - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-    - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
-    - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
-- SQL
